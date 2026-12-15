@@ -1,100 +1,71 @@
+
 # Employee Record Management System – SAP ABAP
 
-A backend-focused employee management project developed using SAP ABAP concepts and Object-Oriented Programming.
-
 ## Project Overview
+An Employee Record Management System developed using SAP ABAP concepts. The project demonstrates employee record handling through ABAP reports, structured data, internal tables, and object-oriented programming.
 
-The Employee Record Management System is designed to manage employee information through basic data management operations.
-
-The project focuses on applying ABAP programming concepts to a practical business scenario, including employee creation, retrieval, updating, deletion and data validation.
-
-## Objectives
-
-- Understand and implement ABAP programming fundamentals.
-- Apply Object-Oriented Programming using classes and methods.
-- Work with structures, internal tables and work areas.
-- Implement CRUD operations.
-- Apply validation and duplicate record checks.
-- Develop a foundation for database-backed employee management in SAP.
-
-## Planned Features
-
-| Feature | Description |
-|---|---|
-| Create Employee | Add a new employee record. |
-| Display Employees | View available employee records. |
-| Search Employee | Find an employee using their ID. |
-| Update Employee | Modify existing employee information. |
-| Delete Employee | Remove an employee record. |
-| Validation | Check employee information before processing. |
-| Duplicate Checking | Prevent duplicate employee IDs. |
+## Features
+- Add employee records
+- Search employees by employee ID
+- Display employee records
+- Update employee information
+- Delete employee records
+- Basic employee data validation
+- Duplicate employee ID prevention
 
 ## Employee Information
-
-Each employee record is designed to contain:
-
+Each employee record contains:
 - Employee ID
 - Employee Name
 - Department
 - Designation
 - Salary
 - Joining Date
-- Email Address
+- Email
 - Employment Status
 
 ## Technology Stack
-
 - SAP ABAP
-- ABAP Development Tools (ADT) for Eclipse
+- ABAP Development Tools (ADT) in Eclipse
 - Object-Oriented ABAP
-- ABAP Internal Tables and Structures
+- Internal Tables and Structures
 - Git and GitHub
 
 ## Project Structure
-
 ```text
 Employee-Record-Management-System/
-│
-├── README.md
-├── src/
-│   └── abap/
-├── docs/
-├── test-cases/
-└── screenshots/
+|
+|-- README.md
+|
+|-- src/
+    |-- abap/
+        |-- z_employee_record_demo.prog.abap
+        |-- zcl_employee_manager.clas.abap
+        |-- z_employee_manager_demo.prog.abap
 ```
 
-## ABAP Concepts
-
-The project is designed to demonstrate:
-
-- ABAP data types and variables
-- Structures and internal tables
+## ABAP Concepts Demonstrated
+- ABAP data types and structures
+- Internal tables
 - Work areas
-- APPEND, READ TABLE, MODIFY and DELETE
-- LOOP AT and conditional statements
-- Classes and methods
-- Data validation
-- Exception handling
+- Classes and objects
+- Methods and parameters
+- CRUD operations
+- Conditional statements
+- Loops
+- System field SY-SUBRC
 
 ## Implementation Status
-
-This repository is currently under development.
-
-The ABAP implementation and supporting documentation are being prepared. Execution and syntax validation in an SAP ABAP backend system are pending access to a working SAP development environment.
-
-No SAP execution results are claimed at this stage.
+The ABAP source files have been added to this repository. The implementation is currently being developed and has not yet been executed or syntax-validated in an SAP backend system.
 
 ## Future Improvements
-
-- Integrate employee records with SAP database tables.
-- Implement database-backed CRUD operations.
-- Add ABAP Unit tests.
-- Validate the implementation in an SAP development system.
+- SAP database table integration
+- Persistent employee data storage
+- ABAP Unit testing
+- Further input validation and error handling
+- SAP backend execution and validation
 
 ## Author
+Mukesh Vislavath
 
-**Mukesh Vislavath**
-
-SAP Certified Back-End Developer – ABAP Cloud
-
-[GitHub](https://github.com/mukeshvislavath)
+SAP Certified – Back-End Developer – ABAP Cloud
